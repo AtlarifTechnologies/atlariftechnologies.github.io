@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://atlariftechnologies.github.io/sitemap.xml
